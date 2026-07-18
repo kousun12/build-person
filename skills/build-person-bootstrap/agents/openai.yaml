@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Person Bootstrap"
+  short_description: "Synthesize a partial, revisable person model"
+  default_prompt: "Use $build-person-bootstrap to synthesize a dated, evidence-calibrated, partial and revisable whole-person working model from the corpus I provide."
